@@ -1,12 +1,12 @@
-### Καλημέρα!👋
+### Καληνύχτα! 👋
 
-- 🎓 I'm **José Hipólito Baez**, a Dual-Intensive **International Commerce** candidate at **Fundació UAB** (Yr 2 GPA `~8.7/10`), **FUAB Formació Promotion Support Trainee** (`2026–2027`), and **Port Operations** trainee at **Port of Barcelona** (*Forma't al Port*).
-- 🎯 Focused on the intersection of **Maritime Finance · Maritime Corporate Procurement · Supply Chain Analytics & AI**.
+- 🎓 I'm **José Hipólito Baez**, a Dual-Intensive **International Commerce** candidate at **Fundació UAB** (Yr 2 GPA `~8.7/10`), **FUAB Formació Promotion Support Trainee** (`2026–2027`), and **Port Operations** & **Port Virtual Lab (PVL — AQUA TEAM 5037)** trainee at **Port of Barcelona** (*Forma't al Port* / Escola Europea).
+- 🎯 Focused on the intersection of **Maritime Finance · Maritime Corporate Procurement · Customs & eBL Compliance · Supply Chain Analytics & AI**.
 - 🚢 Previously supported purchasing & logistics at **Rosario BZ** (`500+` SKUs, Sage ERP 3-way matching with `-18%` billing discrepancies, and `~4 hrs/wk` saved via Python/Pandas CSV automation).
-- 💻 This is my learning & building space: tracking **Python, Supply Chain Analytics, and AI** in [`ai-learning-log`](https://github.com/HipolitoB/ai-learning-log) (*Harvard CS50x*, Domestika Python, and 4 *Anthropic Academy* certifications completed including *Building with the Claude API*; currently finishing *Elements of AI* and *IBM SkillsBuild*), plus web projects like [**Origen Andino**](https://origenandino.base44.app).
+- 💻 This is my learning & building space: tracking **Python, Supply Chain Analytics, PVL Port Operations, and AI** in [`ai-learning-log`](https://github.com/HipolitoB/ai-learning-log) (*Harvard CS50x*, Domestika Python, and **5 *Anthropic Academy* certifications completed** including *Building with the Claude API* and *Building Effective Human-Agent Teams*; currently advancing *Elements of AI*, *IBM SkillsBuild*, *Maritime Shipping & Logistics*, and *Database Agent Development with LangChain*), plus web projects like [**Origen Andino**](https://origenandino.base44.app).
 - 🌏 **Languages I manage & learn** *(530k+ LingQ words · 288k+ Anki reviews · active official-exam sprint)*:
   - **Active Professional Fluency:** Spanish *(Native C2)* · English *(`C1`)* · Japanese *(`C1` · business `keigo`)* · Catalan *(`B2+` Bilingual)* · French *(`B2`)* · Italian *(`B2`)* · Modern Greek *(`B2`)* · Mandarin Chinese *(`B1`)* · Russian *(`B1`)*
-  - **Additional Comprehension & Study:** Hebrew *(`C1` comp)* · Korean *(`C1` comp)* · Portuguese · Latin · Romanian · German · Polish · Czech · Ukrainian · Turkish · Dutch *(`B2–B1` comp)* · Basque & Galician *(`A2/A1`)*
+  - **Additional Comprehension & Study:** Hebrew *(`C1` comp · daily Daf Yomi)* · Korean *(`C1` comp)* · Portuguese · Latin · Romanian · German · Polish · Czech · Ukrainian · Turkish · Dutch *(`B2–B1` comp)* · Basque & Galician *(`A2/A1`)*
 - 📫 How to reach me: [`hipolitobaez223@gmail.com`](mailto:hipolitobaez223@gmail.com) · [Portfolio](https://hipolitob.github.io/)
 
 ---
@@ -14,11 +14,13 @@
 ## 🚀 Featured Projects & Open-Source Tools:
 
 - 🌐 [**Origen Andino**](https://origenandino.base44.app) — Multilingual Salta high-altitude wine export platform (EU/UK trade analytics, sommelier pairing quiz, shipment tracker & localized ES/RO/GB checkout).
-- ⚓ [**`ai-learning-log`**](https://github.com/HipolitoB/ai-learning-log) — Shipped Python maritime tools ([**3-Way PO & Invoice Reconciliation Engine**](https://github.com/HipolitoB/ai-learning-log/blob/main/shipping-projects/po-invoice-reconciliation/reconcile_3way.py), [**Voyage Charter TCE & 2026 EU-ETS Simulator**](https://github.com/HipolitoB/ai-learning-log/blob/main/shipping-projects/voyage-tce-eu-ets-simulator/tce_eu_ets_simulator.py), & [**Container Demurrage Tracker**](https://github.com/HipolitoB/ai-learning-log/blob/main/shipping-projects/container-demurrage-tracker/demurrage_tracker.py)), CO₂ route optimizers, and AI engineering notes.
-- 🏰 [**`aoe2-anki-deck`**](https://github.com/HipolitoB/aoe2-anki-deck) — Fandom MediaWiki dialogue/audio scraper, LingQ CSV→TSV sync & stdlib `.apkg` packager (`2,641` cards across `45` civilizations · [1-Click `.apkg` Releases](https://github.com/HipolitoB/aoe2-anki-deck/releases/latest)).
-- 🗣️ [**`omniglot-anki-deck`**](https://github.com/HipolitoB/omniglot-anki-deck) — Zero-dependency Omniglot phrase & native MP3 scraper (`395+` languages · [10-Language `670`-Card Audio `.apkg` Release](https://github.com/HipolitoB/omniglot-anki-deck/releases/latest)).
-- 📜 [**`sefaria-quote-cli`**](https://github.com/HipolitoB/sefaria-quote-cli) — Multilingual Sefaria REST API quote CLI with English `/api/v3/texts` fallback and *Linguae Universale* ~100-language fuzzy translator.
+- ⚓ [**`ai-learning-log`**](https://github.com/HipolitoB/ai-learning-log) — Shipped Python maritime tools ([**3-Way PO & Invoice Reconciliation Engine**](https://github.com/HipolitoB/ai-learning-log/blob/main/shipping-projects/po-invoice-reconciliation/reconcile_3way.py), [**Voyage Charter TCE & 2026 EU-ETS Simulator**](https://github.com/HipolitoB/ai-learning-log/blob/main/shipping-projects/voyage-tce-eu-ets-simulator/tce_eu_ets_simulator.py), & [**Container Demurrage Tracker**](https://github.com/HipolitoB/ai-learning-log/blob/main/shipping-projects/container-demurrage-tracker/demurrage_tracker.py)), AQUA TEAM (`5037`) PVL notes, and AI engineering logs.
 - 🥐 [**`calculadora-croissant`**](https://github.com/HipolitoB/calculadora-croissant) — 2023 Domestika Tkinter capstone vs. 2026 safe `ast` OOP refactor with Casio-style single-slot `ANS` memory & unit tests.
+- 📜 [**`sefaria-quote-cli`**](https://github.com/HipolitoB/sefaria-quote-cli) — Multilingual Sefaria REST API quote CLI with English `/api/v3/texts` fallback and *Linguae Universale* ~100-language fuzzy translator.
+- 🗣️ [**`arkhjalisme`**](https://github.com/HipolitoB/arkhjalisme) — Constructed language documentation, structured CSV lexicon, Python translator CLI & unit tests.
+- 🏰 [**`aoe2-anki-deck`**](https://github.com/HipolitoB/aoe2-anki-deck) — Fandom MediaWiki dialogue/audio scraper, LingQ CSV→TSV sync & stdlib `.apkg` packager (`2,641` cards across `45` civilizations · [1-Click `.apkg` Releases](https://github.com/HipolitoB/aoe2-anki-deck/releases/latest)).
+- 🌍 [**`omniglot-anki-deck`**](https://github.com/HipolitoB/omniglot-anki-deck) — Zero-dependency Omniglot phrase & native MP3 scraper (`395+` languages · [10-Language `670`-Card Audio `.apkg` Release](https://github.com/HipolitoB/omniglot-anki-deck/releases/latest)).
+- 🎮 [**Steam Workshop Lua Addons**](https://steamcommunity.com/id/remalakiddas/myworkshopfiles/) — 9 published Lua gameplay, audio & visual mods for *The Binding of Isaac: Rebirth* (Soda Stereo / Patricio Rey soundtracks, CoD Zombies waves, MercadoPago Beggars).
 
 ---
 

@@ -26,11 +26,11 @@ jobs:
 
           hour = datetime.now(ZoneInfo("Europe/Madrid")).hour
           if 5 <= hour < 12:
-              greeting = "### Καλημέρα! · Kalimera 👋"
+              greeting = "### Καλημέρα! 👋"
           elif 12 <= hour < 20:
-              greeting = "### Καλησπέρα! · Kalispera 👋"
+              greeting = "### Καλησπέρα! 👋"
           else:
-              greeting = "### Καληνύχτα! · Kalinixta 👋"
+              greeting = "### Καληνύχτα! 👋"
 
           readme = Path("README.md")
           text = readme.read_text(encoding="utf-8")
