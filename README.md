@@ -1,4 +1,4 @@
-### Καλημέρα! 👋
+### Καλησπέρα! 👋
 
 - 🎓 I'm **José Hipólito Baez**, a Dual-Intensive **International Commerce** candidate at **Fundació UAB** (Yr 2 GPA `~8.7/10`), **FUAB Formació Promotion Support Trainee** (`2026–2027`), and **Port Operations** & **Port Virtual Lab (PVL — AQUA TEAM 5037)** trainee at **Port of Barcelona** (*Forma't al Port* / Escola Europea).
 - 🎯 Focused on the intersection of **Maritime Finance · Maritime Corporate Procurement · Customs & eBL Compliance · Supply Chain Analytics & AI**.
