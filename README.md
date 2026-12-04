@@ -23,7 +23,7 @@
 - 🗣️ [**`arkhjalisme`**](https://github.com/HipolitoB/arkhjalisme) — Constructed language documentation, structured CSV lexicon, Python translator CLI & unit tests.
 - 🏰 [**`aoe2-anki-deck`**](https://github.com/HipolitoB/aoe2-anki-deck) & [**`racing-club-anki-deck`**](https://github.com/HipolitoB/racing-club-anki-deck) — Zero-dependency `.apkg` generators (`2,641`-card AoE2 audio deck & `18`-card Racing Club championships deck).
 - 🌍 [**`omniglot-anki-deck`**](https://github.com/HipolitoB/omniglot-anki-deck) — Zero-dependency Omniglot phrase & native MP3 scraper (`395+` languages · [10-Language `670`-Card Audio `.apkg` Release](https://github.com/HipolitoB/omniglot-anki-deck/releases/latest)).
-- 🧩 **Systems & Fun Prototypes:** [**`gb-emulator`**](https://github.com/HipolitoB/gb-emulator) (SM83 CPU + 64 KB MMU) · [**`virtual-ram-pong`**](https://github.com/HipolitoB/virtual-ram-pong) (256-byte RAM Pong) · [**`pacman-source-analyzer`**](https://github.com/HipolitoB/pacman-source-analyzer) (Arcade Ghost AI) · [**`pacman-world-rally-decomp`**](https://github.com/HipolitoB/pacman-world-rally-decomp) (x86/C++ Ghidra Decomp) · [**`kindle-interface`**](https://github.com/HipolitoB/kindle-interface) (E-Ink Reader) · [**`discord-futbol-bots`**](https://github.com/HipolitoB/discord-futbol-bots) · [**`rosario-bz-website`**](https://github.com/HipolitoB/rosario-bz-website) (B2B Textile Catalog & MOQ Quoter) · **Lua Scripting & Game Modding** (9 *The Binding of Isaac: Rebirth* gameplay/audio/UI add-ons in Lua).
+- 🧩 **Systems & Fun Prototypes:** [**`gb-emulator`**](https://github.com/HipolitoB/gb-emulator) (SM83 CPU + 64 KB MMU) · [**`virtual-ram-pong`**](https://github.com/HipolitoB/virtual-ram-pong) (256-byte RAM Pong) · [**`pacman-source-analyzer`**](https://github.com/HipolitoB/pacman-source-analyzer) (Arcade Ghost AI) · [**`kindle-interface`**](https://github.com/HipolitoB/kindle-interface) (E-Ink Reader) · [**`discord-futbol-bots`**](https://github.com/HipolitoB/discord-futbol-bots) · [**`rosario-bz-website`**](https://github.com/HipolitoB/rosario-bz-website) (B2B Textile Catalog & MOQ Quoter) · **Lua Scripting & Game Modding** (9 *The Binding of Isaac: Rebirth* gameplay/audio/UI add-ons in Lua).
 
 ---
 
@@ -48,7 +48,6 @@
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Ghidra](https://img.shields.io/badge/Ghidra-E11D48?style=for-the-badge)
 ![Sage ERP](https://img.shields.io/badge/Sage_ERP-00D639?style=for-the-badge&logoColor=black)
 ![Logistics Systems](https://img.shields.io/badge/Logistics_Systems-EA580C?style=for-the-badge)
 ![Incoterms 2020](https://img.shields.io/badge/Incoterms%C2%AE_2020-0F4C81?style=for-the-badge)
@@ -72,7 +71,7 @@
 | :--- | :--- | :--- |
 | **Python** *(Core Analytics & CLI)* | Maritime finance simulators, 3-way ERP/PO matching, ISO container validation, Anki `.apkg` & ETL pipelines | [`ai-learning-log`](https://github.com/HipolitoB/ai-learning-log), [`boxcheck`](https://github.com/HipolitoB/boxcheck), [`omniglot-anki-deck`](https://github.com/HipolitoB/omniglot-anki-deck), [`aoe2-anki-deck`](https://github.com/HipolitoB/aoe2-anki-deck), [`sefaria-quote-cli`](https://github.com/HipolitoB/sefaria-quote-cli) |
 | **HTML5 / CSS3 / JavaScript** | Multilingual SEO portfolios, B2B storefronts, bonded-warehouse trade atlases & interactive UIs | [`HipolitoB.github.io`](https://hipolitob.github.io/), [`rosario-bz-website`](https://github.com/HipolitoB/rosario-bz-website), [`vins-andins`](https://github.com/HipolitoB/vins-andins), [`kindle-interface`](https://github.com/HipolitoB/kindle-interface) |
-| **C / C++** *(Systems & Decomp)* | Low-level binary reverse engineering (Ghidra), CPU/MMU emulation & memory-constrained engines | [`pacman-world-rally-decomp`](https://github.com/HipolitoB/pacman-world-rally-decomp), [`gb-emulator`](https://github.com/HipolitoB/gb-emulator), [`virtual-ram-pong`](https://github.com/HipolitoB/virtual-ram-pong), [`pacman-source-analyzer`](https://github.com/HipolitoB/pacman-source-analyzer) |
+| **C / C++** *(Systems & Emulation)* | CPU/MMU emulation & memory-constrained engines | [`gb-emulator`](https://github.com/HipolitoB/gb-emulator), [`virtual-ram-pong`](https://github.com/HipolitoB/virtual-ram-pong), [`pacman-source-analyzer`](https://github.com/HipolitoB/pacman-source-analyzer) |
 | **Lua & XML** | Gameplay mechanics, audio/UI extensions & economic satire mods (*The Binding of Isaac: Rebirth*) | 9 custom gameplay/UI/audio mods |
 
 ---
