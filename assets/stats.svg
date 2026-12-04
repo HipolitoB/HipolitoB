@@ -1,0 +1,15 @@
+<svg width="450" height="195" viewBox="0 0 450 195" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="449" height="194" rx="4.5" fill="#1a1b27" stroke="#38bdae" stroke-opacity="0.35"/>
+  <text x="25" y="35" fill="#70a5fd" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="700">José Hipólito Baez's GitHub Stats</text>
+  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" fill="#38bdae">
+    <text x="25" y="72">★ Total Stars Earned:</text><text x="225" y="72" font-weight="700">2</text>
+    <text x="25" y="98">📦 Public Repositories:</text><text x="225" y="98" font-weight="700">17</text>
+    <text x="25" y="124">🍴 Total Forks:</text><text x="225" y="124" font-weight="700">0</text>
+    <text x="25" y="150">👥 Followers:</text><text x="225" y="150" font-weight="700">0</text>
+    <text x="25" y="176">💻 Top Language:</text><text x="225" y="176" font-weight="700">HTML</text>
+  </g>
+  <circle cx="365" cy="112" r="42" stroke="#2a2d3d" stroke-width="8" fill="none"/>
+  <circle cx="365" cy="112" r="42" stroke="#70a5fd" stroke-width="8" stroke-dasharray="220 264" stroke-linecap="round" fill="none" transform="rotate(-90 365 112)"/>
+  <text x="365" y="108" text-anchor="middle" fill="#bf91f3" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700">Active</text>
+  <text x="365" y="126" text-anchor="middle" fill="#70a5fd" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" font-weight="700">Builder</text>
+</svg>

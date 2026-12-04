@@ -63,9 +63,10 @@
 
 ## 📊 GitHub Stats & Language Usage Breakdown:
 
-![José Hipólito Baez GitHub Stats](https://github-readme-stats.vercel.app/api?username=HipolitoB&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![José Hipólito Baez GitHub Stats](./assets/stats.svg)
+![José Hipólito Baez Most Used Languages](./assets/langs-donut.svg)<br/>
 ![José Hipólito Baez GitHub Streak](https://streak-stats.demolab.com/?user=HipolitoB&theme=tokyonight&hide_border=false)<br/>
-![José Hipólito Baez Most Used Programming Languages Percentage Bar — Python, HTML, C++, C, CSS, JavaScript, Lua](https://github-readme-stats.vercel.app/api/top-langs/?username=HipolitoB&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=10&card_width=495&custom_title=Most%20Used%20Languages%20%26%20Systems%20Stack)
+![José Hipólito Baez 3D Contributions & Activity Metrics](./github-metrics.svg)
 
 | Language / Stack | Primary Role in Portfolio | Flagship Public Repositories |
 | :--- | :--- | :--- |
