@@ -1,4 +1,4 @@
-### Καλημέρα! 👋
+### Καλημέρα! 
 
 **Dual-Intensive International Commerce · Port & Logistics IoT (`ActionTracker`, Zona Franca Barcelona) · Maritime Finance, Corporate Procurement & Python/AI Supply Chain Analytics**
 
