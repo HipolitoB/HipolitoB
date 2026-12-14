@@ -26,15 +26,15 @@ jobs:
 
           hour = datetime.now(ZoneInfo("Europe/Madrid")).hour
           if 5 <= hour < 12:
-              greeting = "### Καλημέρα! 👋"
+              greeting = "### Καλημέρα!"
           elif 12 <= hour < 20:
-              greeting = "### Καλησπέρα! 👋"
+              greeting = "### Καλησπέρα!"
           else:
-              greeting = "### Καληνύχτα! 👋"
+              greeting = "### Καληνύχτα!"
 
           readme = Path("README.md")
           text = readme.read_text(encoding="utf-8")
-          new_text, count = re.subn(r"^### .*👋$", greeting, text, count=1, flags=re.MULTILINE)
+          new_text, count = re.subn(r"^### (?:Καλημέρα|Καλησπέρα|Καληνύχτα)!.*$", greeting, text, count=1, flags=re.MULTILINE)
           if count == 0:
               print("ERROR: Greeting heading regex did not match README.md", file=sys.stderr)
               sys.exit(1)
