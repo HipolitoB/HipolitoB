@@ -76,11 +76,5 @@
 
 ---
 
-## Recently Played on Spotify:
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=21gmkpdi77rpy6ngfvgxaccdi&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=true&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=21gmkpdi77rpy6ngfvgxaccdi&redirect=true)
-
----
-
 > *"Hizkuntza bat ez da galtzen ez dakitenek ikasten ez dutelako, dakitenek **txiokatzen** ez dutelako baizik."*  
 > — **J. A. Artze**
