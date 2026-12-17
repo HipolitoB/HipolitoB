@@ -1,6 +1,6 @@
 ### Καληνύχτα!
 
-**Dual-Intensive International Commerce · Port & Logistics IoT (`ActionTracker`, Zona Franca Barcelona) · Maritime Finance, Corporate Procurement & Python/AI Supply Chain Analytics**
+**Dual-Intensive International Commerce · Port & Logistics IoT (`ActionTracker`, Zona Franca Barcelona) · Maritime Finance, Corporate Procurement & Python/AI Supply Chain Analytics.**
 
 - I'm **José Hipólito Baez** (`@HipolitoB`), a Dual-Intensive **International Commerce** candidate at **Fundació UAB**, selected for Dual-Intensive practices at [**ActionTracker**](https://actiontracker.eu/) (**Zona Franca / DFactory Barcelona** — port & industrial logistics IoT, real-time geolocation, and operational intelligence), **FUAB Formació Promotion Support Trainee** (`2026–2027`), and **Port Operations** & **Port Virtual Lab (PVL)** trainee at **Port of Barcelona** (*Forma't al Port* / Escola Europea).
 - Focused on the intersection of **Maritime Finance · Maritime Corporate Procurement · Port IoT & Geofencing · Customs (DUA / Incoterms® 2020) & eBL Compliance · Supply Chain Analytics & AI**.
