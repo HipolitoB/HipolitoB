@@ -13,8 +13,6 @@
 
 ## GitHub Stats & Language Usage Breakdown:
 
-![José Hipólito Baez GitHub Stats](./assets/stats.svg)
-![José Hipólito Baez Most Used Languages](./assets/langs-donut.svg)<br/>
 ![José Hipólito Baez GitHub Streak](https://streak-stats.demolab.com/?user=HipolitoB&theme=tokyonight&hide_border=false)<br/>
 ![José Hipólito Baez 3D Contributions & Activity Metrics](./github-metrics.svg)
 
