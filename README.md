@@ -16,13 +16,6 @@
 ![José Hipólito Baez GitHub Streak](https://streak-stats.demolab.com/?user=HipolitoB&theme=tokyonight&hide_border=false)<br/>
 ![José Hipólito Baez 3D Contributions & Activity Metrics](./github-metrics.svg)
 
-| Language / Stack | Primary Role in Portfolio | Flagship Public Repositories |
-| :--- | :--- | :--- |
-| **Python** *(Core Analytics & CLI)* | Maritime finance simulators, 3-way ERP/PO matching, ISO container validation, Anki `.apkg` & ETL pipelines | [`Study Notes`](https://github.com/HipolitoB/study-notes), [`boxcheck`](https://github.com/HipolitoB/boxcheck), [`omniglot-anki-deck`](https://github.com/HipolitoB/omniglot-anki-deck), [`aoe2-anki-deck`](https://github.com/HipolitoB/aoe2-anki-deck), [`sefaria-quote-cli`](https://github.com/HipolitoB/sefaria-quote-cli) |
-| **HTML5 / CSS3 / JavaScript** | Multilingual SEO portfolios, B2B storefronts, bonded-warehouse trade atlases & interactive UIs | [`HipolitoB.github.io`](https://hipolitob.github.io/), [`rosario-bz-website`](https://github.com/HipolitoB/rosario-bz-website), Vins Andins (Origen Andino), [`kindle-interface`](https://github.com/HipolitoB/kindle-interface) |
-| **C / C++** *(Systems & Emulation)* | CPU/MMU emulation & memory-constrained engines | [`gb-emulator`](https://github.com/HipolitoB/gb-emulator), [`virtual-ram-pong`](https://github.com/HipolitoB/virtual-ram-pong), [`pacman-source-analyzer`](https://github.com/HipolitoB/pacman-source-analyzer) |
-| **Lua & XML** | Gameplay mechanics, audio/UI extensions & economic satire mods (*The Binding of Isaac: Rebirth*) | 9 custom gameplay/UI/audio mods |
-
 ---
 
 > *"Hizkuntza bat ez da galtzen ez dakitenek ikasten ez dutelako, dakitenek **txiokatzen** ez dutelako baizik."*  
