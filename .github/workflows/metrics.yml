@@ -30,3 +30,12 @@ jobs:
           plugin_followup: yes
           plugin_followup_sections: repositories
           config_output: svg
+          extras_css: |
+            h1, h2, h3 { color: #e5192e !important; }
+            .field svg { fill: #e5192e !important; }
+            :root {
+              --color-calendar-graph-day-L1-bg: #ffd6db;
+              --color-calendar-graph-day-L2-bg: #ff8593;
+              --color-calendar-graph-day-L3-bg: #e5192e;
+              --color-calendar-graph-day-L4-bg: #9e0014;
+            }
